@@ -1,5 +1,5 @@
 {
- "_recolha": "2026-11-30",
+ "_recolha": "2026-12-07",
  "varcd": "0008074",
  "url": "https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0008074&lang=PT&Dim1=S7A2011&Dim3=T",
  "_ordem_periodos": [
@@ -722,7 +722,7 @@
    "IndicadorCod": "0008074",
    "IndicadorDsg": "Taxa de criminalidade (‰) por Localização geográfica (NUTS - 2013) e Categoria de crime; Anual - Direcção-Geral da Política de Justiça",
    "MetaInfUrl": "https://www.ine.pt/bddXplorer/htdocs/minfo.jsp?var_cd=0008074&lingua=PT",
-   "DataExtracao": "2026-11-30T19:36:18.975Z",
+   "DataExtracao": "2026-12-07T20:00:15.946Z",
    "DataUltimoAtualizacao": "2026-06-30",
    "UltimoPref": "2022",
    "Dados": {

@@ -1,5 +1,5 @@
 {
- "_recolha": "2026-11-30",
+ "_recolha": "2026-12-07",
  "varcd": "0013473",
  "url": "https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013473&lang=PT&Dim1=S16A20202022",
  "_ordem_periodos": [
@@ -15,8 +15,8 @@
    "IndicadorCod": "0013473",
    "IndicadorDsg": "Esperança de vida à nascença (Metodologia 2007 - Anos) por Local de residência (NUTS - 2024); Anual - INE, Tábuas completas de mortalidade",
    "MetaInfUrl": "https://www.ine.pt/bddXplorer/htdocs/minfo.jsp?var_cd=0013473&lingua=PT",
-   "DataExtracao": "2026-11-30T19:39:21.214Z",
-   "DataUltimoAtualizacao": "2026-10-30",
+   "DataExtracao": "2026-12-07T20:03:24.762Z",
+   "DataUltimoAtualizacao": "2026-12-03",
    "UltimoPref": "2023 - 2025",
    "Dados": {
     "2020 - 2022": [
@@ -729,15 +729,19 @@
       "valor": "78.69"
      },
      {
-      "geocod": "1C4",
-      "geodsg": "Alentejo Central",
-      "ind_string": "78,75",
+      "geocod": "1C2",
+      "geodsg": "Baixo Alentejo",
+      "sinal_conv": "*",
+      "sinal_conv_desc": "Dado rectificado",
+      "ind_string": "78,75 *",
       "valor": "78.75"
      },
      {
-      "geocod": "1C2",
-      "geodsg": "Baixo Alentejo",
-      "ind_string": "79,94",
+      "geocod": "1C3",
+      "geodsg": "Alto Alentejo",
+      "sinal_conv": "*",
+      "sinal_conv_desc": "Dado rectificado",
+      "ind_string": "79,94 *",
       "valor": "79.94"
      },
      {
@@ -777,9 +781,11 @@
       "valor": "80.75"
      },
      {
-      "geocod": "1C3",
-      "geodsg": "Alto Alentejo",
-      "ind_string": "80,85",
+      "geocod": "1C4",
+      "geodsg": "Alentejo Central",
+      "sinal_conv": "*",
+      "sinal_conv_desc": "Dado rectificado",
+      "ind_string": "80,85 *",
       "valor": "80.85"
      },
      {
